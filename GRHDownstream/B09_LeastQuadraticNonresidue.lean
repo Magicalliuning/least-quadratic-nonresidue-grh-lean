@@ -1,7 +1,9 @@
-import GRHDownstream.DirichletLBounds
-import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
-import Mathlib.Analysis.SpecialFunctions.Log.Deriv
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+module
+
+public import GRHDownstream.DirichletLBounds
+public import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
+public import Mathlib.Analysis.SpecialFunctions.Log.Deriv
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 
 /-!
 # Target B09: Vinogradov's least quadratic nonresidue conjecture under GRH
@@ -11,6 +13,9 @@ Matches the exact definition `Nat.leastNonresidue` from
 `LeastQuadraticNonresidue.leastQuadNonresidue_lt_rpow` from
 `FormalConjectures/Wikipedia/LeastQuadraticNonresidue.lean`.
 -/
+
+@[expose] public section
+
 
 open Filter Topology Complex Real
 open scoped BigOperators

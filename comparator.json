@@ -1,13 +1,13 @@
 {
-  "name": "least-quadratic-nonresidue-grh-lean",
-  "toolchain": "leanprover/lean4:v4.35.0",
-  "target_module": "Audit",
-  "declarations": [
-    "Audit.leastQuadNonresidue_lt_rpow"
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "LeastQuadraticNonresidue.leastQuadNonresidue_lt_rpow_of_GRH"
   ],
-  "allowed_axioms": [
+  "definition_names": [],
+  "permitted_axioms": [
     "propext",
-    "Classical.choice",
-    "Quot.sound"
+    "Quot.sound",
+    "Classical.choice"
   ]
 }
