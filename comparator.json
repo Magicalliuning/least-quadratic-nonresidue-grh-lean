@@ -1,0 +1,13 @@
+{
+  "name": "least-quadratic-nonresidue-grh-lean",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "target_module": "Audit",
+  "declarations": [
+    "Audit.leastQuadNonresidue_lt_rpow"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

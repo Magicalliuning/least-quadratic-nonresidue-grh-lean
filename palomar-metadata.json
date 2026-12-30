@@ -1,0 +1,37 @@
+{
+  "schema_version": 3,
+  "title": "Vinogradov's Least Quadratic Nonresidue Conjecture via GRH",
+  "repository": "Magicalliuning/least-quadratic-nonresidue-grh-lean",
+  "license": "Apache-2.0",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "upstream_dependencies": [
+    {
+      "name": "lsernau/grh-lean (DirichletLNonvanishingRightOfHalf)",
+      "repository": "lsernau/grh-lean",
+      "rev": "72fead102f663d5c7a407964a13dc0cf9d977207",
+      "declaration": "LFunction_ne_zero_of_half_lt_re",
+      "independent_verification": "https://math.mit.edu/~drew/shortgrh/"
+    }
+  ],
+  "target": {
+    "source": "google-deepmind/formal-conjectures",
+    "file": "FormalConjectures/Wikipedia/LeastQuadraticNonresidue.lean",
+    "declarations": [
+      "LeastQuadraticNonresidue.leastQuadNonresidue_lt_rpow"
+    ],
+    "msc": ["11A15", "11M20"]
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "forbidden_tokens_checked": {
+    "sorry": 0,
+    "admit": 0,
+    "native_decide": 0,
+    "custom_axioms": 0
+  },
+  "notes": "Self-contained pure-Mathlib Lean 4.35.0 formalization via Borel-Caratheodory, Hadamard three-circles, Littlewood's GRH bounds on L(sigma, chi), and Euler-product comparison for the Legendre character modulo p."
+}

@@ -1,0 +1,27 @@
+version: 1
+project:
+  name: "Vinogradov's Least Quadratic Nonresidue Conjecture via GRH"
+  description: >-
+    Self-contained pure-Mathlib Lean 4 (v4.35.0, Mathlib 56a00585) proof reducing
+    LeastQuadraticNonresidue.leastQuadNonresidue_lt_rpow from google-deepmind/formal-conjectures
+    verbatim to DirichletLNonvanishingRightOfHalf (lsernau/grh-lean@72fead10,
+    grh-compact/src/Main.lean: LFunction_ne_zero_of_half_lt_re, independently audited at
+    https://math.mit.edu/~drew/shortgrh/).
+  license: Apache-2.0
+authors:
+  - name: "Magicalliuning"
+    github: "Magicalliuning"
+classification:
+  arxiv:
+    - math.NT
+  msc2020:
+    - "11A15"
+    - "11M20"
+related_formalizations:
+  - name: "lsernau/grh-lean (grh-compact)"
+    url: "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src/Main.lean"
+    relationship: builds-on
+automation:
+  methods:
+    - ai-assisted
+  notes: "Lean 4.35.0 proof verified with -DwarningAsError=true -DautoImplicit=false and #guard_msgs axiom audit."

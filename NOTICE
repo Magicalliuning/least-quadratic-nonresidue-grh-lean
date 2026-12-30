@@ -1,0 +1,10 @@
+This repository contains original Lean 4 code by Magicalliuning (Apache-2.0) together with:
+
+1. Verbatim target definition `Nat.leastNonresidue` and theorem statement
+   `LeastQuadraticNonresidue.leastQuadNonresidue_lt_rpow` from
+   `google-deepmind/formal-conjectures` (`FormalConjecturesForMathlib/NumberTheory/LeastNonresidue.lean`
+   and `FormalConjectures/Wikipedia/LeastQuadraticNonresidue.lean`), Apache-2.0.
+2. Verbatim upstream hypothesis `DirichletLNonvanishingRightOfHalf` matching
+   `lsernau/grh-lean` commit `72fead102f663d5c7a407964a13dc0cf9d977207`
+   (`grh-compact/src/Statements.lean`, Apache-2.0; independently verified at
+   https://math.mit.edu/~drew/shortgrh/).
